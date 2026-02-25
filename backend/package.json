@@ -1,0 +1,22 @@
+{
+    "name": "waterquality-backend",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Express backend for Water Quality Monitor",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "aws-sdk": "^2.1693.0",
+        "bcryptjs": "^3.0.3",
+        "cors": "^2.8.6",
+        "dotenv": "^17.3.1",
+        "express": "^5.2.1",
+        "multer": "^2.0.2"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
